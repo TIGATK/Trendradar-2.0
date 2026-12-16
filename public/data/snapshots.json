@@ -17,7 +17,7 @@
     }
   ],
   "live": true,
-  "generated": "2026-12-15T23:58:54.678Z",
+  "generated": "2026-12-16T15:00:20.692Z",
   "today": "2026-12-16",
   "startDate": "2026-09-18",
   "endDate": "2026-12-16",
@@ -26,7 +26,7 @@
     "beitraege": 88,
     "quellenOk": 10,
     "quellenFehler": 9,
-    "laufzeitSek": 8
+    "laufzeitSek": 16
   },
   "sources": [
     {
@@ -109,63 +109,63 @@
       "url": "https://de.wikipedia.org/wiki/Digitale_Gesundheitsanwendung",
       "type": "Nachfrage",
       "status": "ok",
-      "items": 509
+      "items": 513
     },
     {
       "name": "Wikipedia: Elektronische Gesundheitskarte",
       "url": "https://de.wikipedia.org/wiki/Elektronische_Gesundheitskarte",
       "type": "Nachfrage",
       "status": "ok",
-      "items": 2005
+      "items": 2018
     },
     {
       "name": "Wikipedia: Elektronische Patientenakte (Deutschland)",
       "url": "https://de.wikipedia.org/wiki/Elektronische_Patientenakte_(Deutschland)",
       "type": "Nachfrage",
       "status": "ok",
-      "items": 1216
+      "items": 1230
     },
     {
       "name": "Wikipedia: Elektronischer Heilberufsausweis",
       "url": "https://de.wikipedia.org/wiki/Elektronischer_Heilberufsausweis",
       "type": "Nachfrage",
       "status": "ok",
-      "items": 309
+      "items": 313
     },
     {
       "name": "Wikipedia: Elektronisches Rezept",
       "url": "https://de.wikipedia.org/wiki/Elektronisches_Rezept",
       "type": "Nachfrage",
       "status": "ok",
-      "items": 406
+      "items": 412
     },
     {
       "name": "Wikipedia: Europäischer Gesundheitsdatenraum",
       "url": "https://de.wikipedia.org/wiki/Europäischer_Gesundheitsdatenraum",
       "type": "Nachfrage",
       "status": "ok",
-      "items": 109
+      "items": 110
     },
     {
       "name": "Wikipedia: Gematik",
       "url": "https://de.wikipedia.org/wiki/Gematik",
       "type": "Nachfrage",
       "status": "ok",
-      "items": 2619
+      "items": 2656
     },
     {
       "name": "Wikipedia: Telematikinfrastruktur",
       "url": "https://de.wikipedia.org/wiki/Telematikinfrastruktur",
       "type": "Nachfrage",
       "status": "ok",
-      "items": 1049
+      "items": 1068
     },
     {
       "name": "Wikipedia: Telemedizin",
       "url": "https://de.wikipedia.org/wiki/Telemedizin",
       "type": "Nachfrage",
       "status": "ok",
-      "items": 695
+      "items": 699
     }
   ],
   "topics": [
@@ -484,7 +484,8 @@
             "2026-12-11": 14,
             "2026-12-12": 2,
             "2026-12-13": 10,
-            "2026-12-14": 11
+            "2026-12-14": 11,
+            "2026-12-15": 14
           },
           "series": [
             16,
@@ -575,7 +576,7 @@
             2,
             10,
             11,
-            0,
+            14,
             0
           ],
           "smooth": [
@@ -667,13 +668,13 @@
             11.57,
             11.71,
             11.57,
-            10.14,
-            8.29
+            12.14,
+            10.29
           ],
-          "total": 1252,
-          "last7": 58,
+          "total": 1266,
+          "last7": 72,
           "prev7": 74,
-          "momentum": 0.78,
+          "momentum": 0.97,
           "hat": true
         }
       },
@@ -1201,7 +1202,8 @@
             "2026-12-11": 1,
             "2026-12-12": 4,
             "2026-12-13": 1,
-            "2026-12-14": 1
+            "2026-12-14": 1,
+            "2026-12-15": 6
           },
           "series": [
             7,
@@ -1292,7 +1294,7 @@
             4,
             1,
             1,
-            0,
+            6,
             0
           ],
           "smooth": [
@@ -1384,13 +1386,13 @@
             2.71,
             2.86,
             2.71,
-            2,
-            1.71
+            2.86,
+            2.57
           ],
-          "total": 433,
-          "last7": 12,
+          "total": 439,
+          "last7": 18,
           "prev7": 21,
-          "momentum": 0.57,
+          "momentum": 0.86,
           "hat": true
         }
       },
@@ -3204,7 +3206,8 @@
             "2026-12-11": 16,
             "2026-12-12": 11,
             "2026-12-13": 13,
-            "2026-12-14": 22
+            "2026-12-14": 22,
+            "2026-12-15": 37
           },
           "series": [
             57,
@@ -3295,7 +3298,7 @@
             11,
             13,
             22,
-            0,
+            37,
             0
           ],
           "smooth": [
@@ -3387,13 +3390,13 @@
             23.71,
             24.29,
             23.57,
-            19,
-            14.43
+            24.29,
+            19.71
           ],
-          "total": 2686,
-          "last7": 101,
+          "total": 2723,
+          "last7": 138,
           "prev7": 195,
-          "momentum": 0.52,
+          "momentum": 0.71,
           "hat": true
         }
       },
@@ -4269,7 +4272,8 @@
             "2026-12-11": 36,
             "2026-12-12": 11,
             "2026-12-13": 24,
-            "2026-12-14": 19
+            "2026-12-14": 19,
+            "2026-12-15": 17
           },
           "series": [
             47,
@@ -4360,7 +4364,7 @@
             11,
             24,
             19,
-            0,
+            17,
             0
           ],
           "smooth": [
@@ -4452,13 +4456,13 @@
             26.43,
             26.86,
             25.43,
-            22.14,
-            17.14
+            24.57,
+            19.57
           ],
-          "total": 2534,
-          "last7": 120,
+          "total": 2551,
+          "last7": 137,
           "prev7": 185,
-          "momentum": 0.65,
+          "momentum": 0.74,
           "hat": true
         }
       },
@@ -5296,7 +5300,8 @@
             "2026-12-11": 0,
             "2026-12-12": 1,
             "2026-12-13": 1,
-            "2026-12-14": 1
+            "2026-12-14": 1,
+            "2026-12-15": 1
           },
           "series": [
             1,
@@ -5387,7 +5392,7 @@
             1,
             1,
             1,
-            0,
+            1,
             0
           ],
           "smooth": [
@@ -5479,13 +5484,13 @@
             1.14,
             1.14,
             0.86,
-            0.57,
-            0.43
+            0.71,
+            0.57
           ],
-          "total": 129,
-          "last7": 3,
+          "total": 130,
+          "last7": 4,
           "prev7": 10,
-          "momentum": 0.3,
+          "momentum": 0.4,
           "hat": true
         }
       },
@@ -5944,7 +5949,8 @@
             "2026-12-11": 8,
             "2026-12-12": 4,
             "2026-12-13": 7,
-            "2026-12-14": 15
+            "2026-12-14": 15,
+            "2026-12-15": 8
           },
           "series": [
             19,
@@ -6035,7 +6041,7 @@
             4,
             7,
             15,
-            0,
+            8,
             0
           ],
           "smooth": [
@@ -6127,13 +6133,13 @@
             8,
             8,
             8.57,
-            7.57,
-            6.57
+            8.71,
+            7.71
           ],
-          "total": 1314,
-          "last7": 46,
+          "total": 1322,
+          "last7": 54,
           "prev7": 67,
-          "momentum": 0.69,
+          "momentum": 0.81,
           "hat": true
         }
       },
@@ -6605,7 +6611,8 @@
             "2026-12-11": 5,
             "2026-12-12": 5,
             "2026-12-13": 6,
-            "2026-12-14": 5
+            "2026-12-14": 5,
+            "2026-12-15": 19
           },
           "series": [
             14,
@@ -6696,7 +6703,7 @@
             5,
             6,
             5,
-            0,
+            19,
             0
           ],
           "smooth": [
@@ -6788,13 +6795,13 @@
             8.43,
             8,
             7.43,
-            6.14,
-            4.71
+            8.86,
+            7.43
           ],
-          "total": 1093,
-          "last7": 33,
+          "total": 1112,
+          "last7": 52,
           "prev7": 55,
-          "momentum": 0.6,
+          "momentum": 0.95,
           "hat": true
         }
       },
