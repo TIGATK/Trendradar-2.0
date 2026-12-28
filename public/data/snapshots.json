@@ -17,13 +17,13 @@
     }
   ],
   "live": true,
-  "generated": "2026-12-27T10:55:20.492Z",
-  "today": "2026-12-27",
-  "startDate": "2026-09-29",
-  "endDate": "2026-12-27",
+  "generated": "2026-12-28T12:44:30.424Z",
+  "today": "2026-12-28",
+  "startDate": "2026-09-30",
+  "endDate": "2026-12-28",
   "days": 90,
   "stats": {
-    "beitraege": 88,
+    "beitraege": 89,
     "quellenOk": 10,
     "quellenFehler": 9,
     "laufzeitSek": 8
@@ -48,7 +48,7 @@
       "url": "https://rss.aerzteblatt.de/rss/news.asp",
       "type": "RSS",
       "status": "ok",
-      "items": 0
+      "items": 1
     },
     {
       "name": "gematik Newsroom",
@@ -77,7 +77,7 @@
       "url": "https://mastodon.social/api/v1/timelines/tag/ePA?limit=40",
       "type": "Social",
       "status": "ok",
-      "items": 25,
+      "items": 23,
       "roh": 40
     },
     {
@@ -109,63 +109,63 @@
       "url": "https://de.wikipedia.org/wiki/Digitale_Gesundheitsanwendung",
       "type": "Nachfrage",
       "status": "ok",
-      "items": 488
+      "items": 495
     },
     {
       "name": "Wikipedia: Elektronische Gesundheitskarte",
       "url": "https://de.wikipedia.org/wiki/Elektronische_Gesundheitskarte",
       "type": "Nachfrage",
       "status": "ok",
-      "items": 1946
+      "items": 1930
     },
     {
       "name": "Wikipedia: Elektronische Patientenakte (Deutschland)",
       "url": "https://de.wikipedia.org/wiki/Elektronische_Patientenakte_(Deutschland)",
       "type": "Nachfrage",
       "status": "ok",
-      "items": 1198
+      "items": 1194
     },
     {
       "name": "Wikipedia: Elektronischer Heilberufsausweis",
       "url": "https://de.wikipedia.org/wiki/Elektronischer_Heilberufsausweis",
       "type": "Nachfrage",
       "status": "ok",
-      "items": 314
+      "items": 319
     },
     {
       "name": "Wikipedia: Elektronisches Rezept",
       "url": "https://de.wikipedia.org/wiki/Elektronisches_Rezept",
       "type": "Nachfrage",
       "status": "ok",
-      "items": 370
+      "items": 367
     },
     {
       "name": "Wikipedia: Europäischer Gesundheitsdatenraum",
       "url": "https://de.wikipedia.org/wiki/Europäischer_Gesundheitsdatenraum",
       "type": "Nachfrage",
       "status": "ok",
-      "items": 107
+      "items": 102
     },
     {
       "name": "Wikipedia: Gematik",
       "url": "https://de.wikipedia.org/wiki/Gematik",
       "type": "Nachfrage",
       "status": "ok",
-      "items": 2491
+      "items": 2447
     },
     {
       "name": "Wikipedia: Telematikinfrastruktur",
       "url": "https://de.wikipedia.org/wiki/Telematikinfrastruktur",
       "type": "Nachfrage",
       "status": "ok",
-      "items": 953
+      "items": 915
     },
     {
       "name": "Wikipedia: Telemedizin",
       "url": "https://de.wikipedia.org/wiki/Telemedizin",
       "type": "Nachfrage",
       "status": "ok",
-      "items": 685
+      "items": 679
     }
   ],
   "topics": [
@@ -178,7 +178,6 @@
       "signals": {
         "aktivitaet": {
           "counts": {
-            "2026-09-29": 1,
             "2026-10-01": 6,
             "2026-10-02": 2,
             "2026-10-05": 2,
@@ -203,7 +202,6 @@
             "2026-10-14": 1
           },
           "series": [
-            1,
             0,
             6,
             2,
@@ -292,16 +290,16 @@
             0,
             0,
             0,
+            0,
             0
           ],
           "smooth": [
-            1,
-            0.5,
-            2.33,
-            2.25,
+            0,
+            3,
+            2.67,
+            2,
             1.8,
-            1.67,
-            1.71,
+            1.83,
             1.86,
             2.29,
             1.86,
@@ -384,9 +382,10 @@
             0,
             0,
             0,
+            0,
             0
           ],
-          "total": 44,
+          "total": 43,
           "last7": 0,
           "prev7": 0,
           "momentum": 0,
@@ -394,7 +393,6 @@
         },
         "interesse": {
           "counts": {
-            "2026-09-29": 17,
             "2026-09-30": 13,
             "2026-10-01": 22,
             "2026-10-02": 10,
@@ -482,10 +480,10 @@
             "2026-12-23": 11,
             "2026-12-24": 7,
             "2026-12-25": 10,
-            "2026-12-26": 4
+            "2026-12-26": 4,
+            "2026-12-27": 8
           },
           "series": [
-            17,
             13,
             22,
             10,
@@ -574,16 +572,16 @@
             7,
             10,
             4,
+            8,
             0
           ],
           "smooth": [
-            17,
+            13,
+            17.5,
             15,
-            17.33,
-            15.5,
-            14.6,
-            14.33,
-            14.57,
+            14,
+            13.8,
+            14.17,
             15,
             16.71,
             16.29,
@@ -666,12 +664,13 @@
             10,
             9.43,
             9.57,
-            7.29
+            8.43,
+            6.57
           ],
-          "total": 1227,
-          "last7": 51,
-          "prev7": 78,
-          "momentum": 0.65,
+          "total": 1218,
+          "last7": 46,
+          "prev7": 80,
+          "momentum": 0.57,
           "hat": true
         }
       },
@@ -929,7 +928,6 @@
             0,
             0,
             0,
-            0,
             3,
             0,
             0,
@@ -1010,6 +1008,7 @@
             0,
             0,
             0,
+            0,
             0
           ],
           "smooth": [
@@ -1021,42 +1020,42 @@
             0,
             0,
             0,
+            0.43,
+            0.43,
+            0.43,
+            0.43,
+            0.43,
+            0.43,
+            0.43,
+            0.14,
+            0.14,
+            0.14,
+            0.14,
+            0.29,
+            0.29,
+            0.43,
+            0.29,
+            0.43,
+            0.57,
+            0.57,
+            0.43,
+            0.43,
+            0.29,
+            0.29,
+            0.14,
+            0.14,
+            0.14,
+            0.14,
+            0.14,
+            0.14,
+            0.29,
+            0.29,
+            0.14,
+            0.14,
+            0.14,
+            0.14,
+            0.14,
             0,
-            0.43,
-            0.43,
-            0.43,
-            0.43,
-            0.43,
-            0.43,
-            0.43,
-            0.14,
-            0.14,
-            0.14,
-            0.14,
-            0.29,
-            0.29,
-            0.43,
-            0.29,
-            0.43,
-            0.57,
-            0.57,
-            0.43,
-            0.43,
-            0.29,
-            0.29,
-            0.14,
-            0.14,
-            0.14,
-            0.14,
-            0.14,
-            0.14,
-            0.29,
-            0.29,
-            0.14,
-            0.14,
-            0.14,
-            0.14,
-            0.14,
             0,
             0,
             0,
@@ -1112,7 +1111,6 @@
         },
         "interesse": {
           "counts": {
-            "2026-09-29": 4,
             "2026-09-30": 5,
             "2026-10-01": 5,
             "2026-10-02": 10,
@@ -1200,10 +1198,10 @@
             "2026-12-23": 2,
             "2026-12-24": 0,
             "2026-12-25": 2,
-            "2026-12-26": 1
+            "2026-12-26": 1,
+            "2026-12-27": 1
           },
           "series": [
-            4,
             5,
             5,
             10,
@@ -1292,16 +1290,16 @@
             0,
             2,
             1,
+            1,
             0
           ],
           "smooth": [
-            4,
-            4.5,
-            4.67,
-            6,
             5,
-            4.67,
-            6.71,
+            5,
+            6.67,
+            5.25,
+            4.8,
+            7.17,
             6.57,
             6.71,
             6.29,
@@ -1384,9 +1382,10 @@
             1.43,
             1.43,
             1.29,
+            1.43,
             1.29
           ],
-          "total": 382,
+          "total": 379,
           "last7": 9,
           "prev7": 16,
           "momentum": 0.56,
@@ -1521,7 +1520,6 @@
             0,
             0,
             0,
-            0,
             3,
             2,
             0,
@@ -1532,6 +1530,7 @@
             0,
             0,
             1,
+            0,
             0,
             0,
             0,
@@ -1613,7 +1612,6 @@
             0,
             0,
             0,
-            0,
             0.43,
             0.71,
             0.71,
@@ -1630,6 +1628,7 @@
             0.14,
             0.14,
             0.14,
+            0,
             0,
             0,
             0,
@@ -1964,9 +1963,9 @@
             0,
             0,
             0,
+            2,
+            2,
             0,
-            2,
-            2,
             0,
             0,
             0,
@@ -2056,15 +2055,15 @@
             0,
             0,
             0,
+            0.29,
+            0.57,
+            0.57,
+            0.57,
+            0.57,
+            0.57,
+            0.57,
+            0.29,
             0,
-            0.29,
-            0.57,
-            0.57,
-            0.57,
-            0.57,
-            0.57,
-            0.57,
-            0.29,
             0,
             0,
             0,
@@ -2394,7 +2393,6 @@
             "2026-10-19": 1
           },
           "series": [
-            0,
             1,
             0,
             0,
@@ -2415,6 +2413,7 @@
             0,
             0,
             1,
+            0,
             0,
             0,
             0,
@@ -2486,14 +2485,13 @@
             0
           ],
           "smooth": [
-            0,
+            1,
             0.5,
             0.33,
             0.25,
             0.2,
             0.17,
             0.14,
-            0.14,
             0,
             0,
             0,
@@ -2513,6 +2511,7 @@
             0.14,
             0.14,
             0.14,
+            0,
             0,
             0,
             0,
@@ -2827,7 +2826,6 @@
             0,
             0,
             0,
-            0,
             1,
             2,
             0,
@@ -2910,10 +2908,10 @@
             0,
             0,
             0,
+            0,
             0
           ],
           "smooth": [
-            0,
             0,
             0,
             0,
@@ -3002,6 +3000,7 @@
             0,
             0,
             0,
+            0,
             0
           ],
           "total": 4,
@@ -3012,7 +3011,6 @@
         },
         "interesse": {
           "counts": {
-            "2026-09-29": 61,
             "2026-09-30": 44,
             "2026-10-01": 35,
             "2026-10-02": 43,
@@ -3100,10 +3098,10 @@
             "2026-12-23": 37,
             "2026-12-24": 14,
             "2026-12-25": 9,
-            "2026-12-26": 16
+            "2026-12-26": 16,
+            "2026-12-27": 16
           },
           "series": [
-            61,
             44,
             35,
             43,
@@ -3192,16 +3190,16 @@
             14,
             9,
             16,
+            16,
             0
           ],
           "smooth": [
-            61,
-            52.5,
-            46.67,
-            45.75,
-            38.6,
-            34.33,
-            33.14,
+            44,
+            39.5,
+            40.67,
+            33,
+            29,
+            28.5,
             31.14,
             30.43,
             31.14,
@@ -3284,12 +3282,13 @@
             21.86,
             21,
             22.14,
-            20.86
+            23.14,
+            17.29
           ],
-          "total": 2527,
-          "last7": 146,
-          "prev7": 146,
-          "momentum": 1,
+          "total": 2482,
+          "last7": 121,
+          "prev7": 165,
+          "momentum": 0.73,
           "hat": true
         }
       },
@@ -3352,7 +3351,6 @@
             "2026-10-07": 2
           },
           "series": [
-            0,
             0,
             0,
             0,
@@ -3441,10 +3439,10 @@
             0,
             0,
             0,
+            0,
             0
           ],
           "smooth": [
-            0,
             0,
             0,
             0,
@@ -3480,6 +3478,7 @@
             0.14,
             0.14,
             0.14,
+            0,
             0,
             0,
             0,
@@ -3858,7 +3857,6 @@
             0,
             0,
             0,
-            0,
             1,
             0,
             0,
@@ -3869,6 +3867,7 @@
             0,
             0,
             1,
+            0,
             0,
             0,
             0,
@@ -3950,7 +3949,6 @@
             0,
             0,
             0,
-            0,
             0.14,
             0.14,
             0.14,
@@ -3967,6 +3965,7 @@
             0.14,
             0.14,
             0.14,
+            0,
             0,
             0,
             0,
@@ -4039,7 +4038,6 @@
         },
         "interesse": {
           "counts": {
-            "2026-09-29": 32,
             "2026-09-30": 38,
             "2026-10-01": 30,
             "2026-10-02": 33,
@@ -4127,10 +4125,10 @@
             "2026-12-23": 31,
             "2026-12-24": 13,
             "2026-12-25": 21,
-            "2026-12-26": 17
+            "2026-12-26": 17,
+            "2026-12-27": 14
           },
           "series": [
-            32,
             38,
             30,
             33,
@@ -4219,16 +4217,16 @@
             13,
             21,
             17,
+            14,
             0
           ],
           "smooth": [
-            32,
-            35,
-            33.33,
-            33.25,
-            32.2,
-            30.5,
-            34.86,
+            38,
+            34,
+            33.67,
+            32.25,
+            30.2,
+            35.33,
             34.57,
             34.71,
             35.86,
@@ -4311,12 +4309,13 @@
             18.71,
             18.43,
             18.29,
-            16.71
+            18.71,
+            16.29
           ],
-          "total": 2406,
-          "last7": 117,
-          "prev7": 140,
-          "momentum": 0.84,
+          "total": 2388,
+          "last7": 114,
+          "prev7": 138,
+          "momentum": 0.83,
           "hat": true
         }
       },
@@ -4354,7 +4353,6 @@
       "signals": {
         "aktivitaet": {
           "counts": {
-            "2026-09-29": 1,
             "2026-10-14": 2,
             "2026-10-09": 1,
             "2026-10-12": 1,
@@ -4362,7 +4360,6 @@
             "2026-11-05": 1
           },
           "series": [
-            1,
             0,
             0,
             0,
@@ -4451,16 +4448,16 @@
             0,
             0,
             0,
+            0,
             0
           ],
           "smooth": [
-            1,
-            0.5,
-            0.33,
-            0.25,
-            0.2,
-            0.17,
-            0.14,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
             0,
             0,
             0,
@@ -4498,6 +4495,7 @@
             0.14,
             0.14,
             0.14,
+            0,
             0,
             0,
             0,
@@ -4545,7 +4543,7 @@
             0,
             0
           ],
-          "total": 7,
+          "total": 6,
           "last7": 0,
           "prev7": 0,
           "momentum": 0,
@@ -4799,13 +4797,6 @@
           "d": "09.10.",
           "u": "https://social.tchncs.de/@kuketzblog/117409659159392596",
           "iso": "2026-10-09"
-        },
-        {
-          "t": "heise-Angebot: iX-Workshop IT-Grundschutz-Praktiker mit Zertifikat",
-          "s": "heise Newsticker",
-          "d": "29.09.",
-          "u": "https://www.heise.de/news/iX-Workshop-IT-Grundschutz-Praktiker-mit-Zertifikat-11451831.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-          "iso": "2026-09-29"
         }
       ],
       "note": "",
@@ -4820,7 +4811,6 @@
       "signals": {
         "aktivitaet": {
           "counts": {
-            "2026-09-29": 1,
             "2026-10-04": 1,
             "2026-10-07": 1,
             "2026-10-09": 1,
@@ -4832,7 +4822,6 @@
             "2026-11-08": 1
           },
           "series": [
-            1,
             0,
             0,
             0,
@@ -4921,16 +4910,16 @@
             0,
             0,
             0,
+            0,
             0
           ],
           "smooth": [
-            1,
-            0.5,
-            0.33,
-            0.25,
+            0,
+            0,
+            0,
+            0,
             0.2,
-            0.33,
-            0.29,
+            0.17,
             0.14,
             0.29,
             0.29,
@@ -5013,9 +5002,10 @@
             0,
             0,
             0,
+            0,
             0
           ],
-          "total": 11,
+          "total": 10,
           "last7": 0,
           "prev7": 0,
           "momentum": 0,
@@ -5023,7 +5013,6 @@
         },
         "interesse": {
           "counts": {
-            "2026-09-29": 10,
             "2026-09-30": 4,
             "2026-10-01": 0,
             "2026-10-02": 0,
@@ -5109,10 +5098,10 @@
             "2026-12-23": 1,
             "2026-12-24": 0,
             "2026-12-25": 0,
-            "2026-12-26": 0
+            "2026-12-26": 0,
+            "2026-12-27": 0
           },
           "series": [
-            10,
             4,
             0,
             0,
@@ -5201,16 +5190,16 @@
             0,
             0,
             0,
+            0,
             0
           ],
           "smooth": [
-            10,
-            7,
-            4.67,
-            3.5,
-            3.2,
-            2.67,
-            2.43,
+            4,
+            2,
+            1.33,
+            1.5,
+            1.2,
+            1.17,
             1.29,
             1.57,
             1.86,
@@ -5293,12 +5282,13 @@
             0.43,
             0.29,
             0.29,
-            0.29
+            0.29,
+            0.14
           ],
-          "total": 123,
-          "last7": 2,
+          "total": 113,
+          "last7": 1,
           "prev7": 6,
-          "momentum": 0.33,
+          "momentum": 0.17,
           "hat": true
         }
       },
@@ -5419,20 +5409,6 @@
           "d": "04.10.",
           "u": "https://vutuv.de/sinemus/posts/01a10561-9054-7bdb-b85a-5ead0434a627",
           "iso": "2026-10-04"
-        },
-        {
-          "t": "E-Patientenakte: Wenig Aufklärung über Forschungsdatenausleitung",
-          "s": "heise Newsticker",
-          "d": "29.09.",
-          "u": "https://www.heise.de/news/Forschungsdaten-aus-E-Patientenakte-Kassen-informieren-erst-kurz-vor-dem-Start-11469499.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-          "iso": "2026-09-29"
-        },
-        {
-          "t": "Die ePA zeigt wieder sehr schön, wie man »Freiwilligkeit« neu definiert: Ab Ende Oktober sollen pseudonymisierte Daten aus der Medikationsliste standardmäßig an das Forschungsdaten",
-          "s": "Mastodon: #ePA",
-          "d": "29.09.",
-          "u": "https://social.tchncs.de/@kuketzblog/117355866966250691",
-          "iso": "2026-09-29"
         }
       ],
       "note": "",
@@ -5457,7 +5433,6 @@
             "2026-11-09": 2
           },
           "series": [
-            0,
             0,
             0,
             0,
@@ -5546,10 +5521,10 @@
             0,
             0,
             0,
+            0,
             0
           ],
           "smooth": [
-            0,
             0,
             0,
             0,
@@ -5638,6 +5613,7 @@
             0,
             0,
             0,
+            0,
             0
           ],
           "total": 9,
@@ -5648,7 +5624,6 @@
         },
         "interesse": {
           "counts": {
-            "2026-09-29": 14,
             "2026-09-30": 22,
             "2026-10-01": 12,
             "2026-10-02": 10,
@@ -5736,10 +5711,10 @@
             "2026-12-23": 8,
             "2026-12-24": 10,
             "2026-12-25": 9,
-            "2026-12-26": 6
+            "2026-12-26": 6,
+            "2026-12-27": 12
           },
           "series": [
-            14,
             22,
             12,
             10,
@@ -5828,16 +5803,16 @@
             10,
             9,
             6,
+            12,
             0
           ],
           "smooth": [
-            14,
-            18,
-            16,
-            14.5,
-            13,
-            14.33,
-            14.71,
+            22,
+            17,
+            14.67,
+            12.75,
+            14.4,
+            14.83,
             16.14,
             15.86,
             16.71,
@@ -5920,12 +5895,13 @@
             8.14,
             8.57,
             8.71,
-            7.86
+            9.57,
+            7.71
           ],
-          "total": 1258,
-          "last7": 55,
-          "prev7": 58,
-          "momentum": 0.95,
+          "total": 1256,
+          "last7": 54,
+          "prev7": 56,
+          "momentum": 0.96,
           "hat": true
         }
       },
@@ -6108,11 +6084,12 @@
             "2026-12-21": 1,
             "2026-12-23": 7,
             "2026-12-24": 1,
-            "2026-12-26": 2,
-            "2026-12-25": 1
+            "2026-12-25": 1,
+            "2026-12-28": 1,
+            "2026-12-27": 1,
+            "2026-12-26": 2
           },
           "series": [
-            0,
             1,
             2,
             2,
@@ -6201,16 +6178,16 @@
             1,
             1,
             2,
-            0
+            1,
+            1
           ],
           "smooth": [
-            0,
-            0.5,
             1,
+            1.5,
+            1.67,
             1.25,
             1,
             0.83,
-            0.71,
             0.86,
             1,
             0.86,
@@ -6293,17 +6270,17 @@
             2.86,
             2.14,
             2,
-            1.71
+            1.86,
+            1.86
           ],
-          "total": 221,
-          "last7": 12,
-          "prev7": 28,
-          "momentum": 0.43,
+          "total": 223,
+          "last7": 13,
+          "prev7": 26,
+          "momentum": 0.5,
           "hat": true
         },
         "interesse": {
           "counts": {
-            "2026-09-29": 41,
             "2026-09-30": 17,
             "2026-10-01": 23,
             "2026-10-02": 25,
@@ -6391,10 +6368,10 @@
             "2026-12-23": 14,
             "2026-12-24": 1,
             "2026-12-25": 0,
-            "2026-12-26": 4
+            "2026-12-26": 4,
+            "2026-12-27": 3
           },
           "series": [
-            41,
             17,
             23,
             25,
@@ -6483,16 +6460,16 @@
             1,
             0,
             4,
+            3,
             0
           ],
           "smooth": [
-            41,
-            29,
-            27,
-            26.5,
-            22.6,
-            21,
-            21.71,
+            17,
+            20,
+            21.67,
+            18,
+            17,
+            18.5,
             18.14,
             20,
             20.29,
@@ -6575,12 +6552,13 @@
             5.14,
             3.71,
             4.14,
+            4.57,
             4.14
           ],
-          "total": 983,
+          "total": 945,
           "last7": 29,
-          "prev7": 51,
-          "momentum": 0.57,
+          "prev7": 49,
+          "momentum": 0.59,
           "hat": true
         }
       },
@@ -6599,6 +6577,20 @@
         "Arne Pullwitt"
       ],
       "heads": [
+        {
+          "t": "Krankengeld: Hausärzte kritisieren Druck auf Betroffene",
+          "s": "Deutsches Aerzteblatt",
+          "d": "28.12.",
+          "u": "https://www.aerzteblatt.de/news/krankengeld-hausarzte-kritisieren-druck-auf-betroffene-bc6aefcd-0ad9-4852-9079-ab35160d7dcd",
+          "iso": "2026-12-28"
+        },
+        {
+          "t": "Researchers and the public could lose a key tool for tracking pollution. EPA to retire huge public archive of environmental records The U.S. Environmental Protection Agency plans t",
+          "s": "Mastodon: #ePA",
+          "d": "27.12.",
+          "u": "https://mastodon.social/@Basilisknews/117859399247753205",
+          "iso": "2026-12-27"
+        },
         {
           "t": "Internet Archive Blog: Keeping the EPA’s Public Record Online: Introducing EPA Archive Search. “The EPA plans to remove online records; the Internet Archive has preserved this valu",
           "s": "Mastodon: #ePA",
@@ -6793,20 +6785,6 @@
           "s": "Mastodon: #ePA",
           "d": "17.12.",
           "u": "https://mastodon.social/@ChrisPirillo/117800306640072511",
-          "iso": "2026-12-17"
-        },
-        {
-          "t": "DATE: November 26, 2026 at 12:27 PM SOURCE: NYU Information for Practice TITLE: Effects of e-Health interventions on psychological outcomes among high-risk pregnant women: a system",
-          "s": "Mastodon: #eHealth",
-          "d": "17.12.",
-          "u": "https://mastodon.clinicians-exchange.org/@PsychResearchBot/117800365772518033",
-          "iso": "2026-12-17"
-        },
-        {
-          "t": "KI-Patente in der Medizin: Deutschland liegt in Europa vorn",
-          "s": "heise Newsticker",
-          "d": "17.12.",
-          "u": "https://www.heise.de/news/KI-Patente-in-der-Medizin-Deutschland-liegt-in-Europa-vorn-11552712.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
           "iso": "2026-12-17"
         }
       ],
